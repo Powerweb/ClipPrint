@@ -4,7 +4,7 @@ iPhoneやiPadから「プリント」すると、内容がMacのクリップボ�
 
 ## ダウンロード
 
-**[最新版をダウンロード（ClipPrint.zip）](https://github.com/Powerweb/ClipPrint/releases/latest)**
+**[最新版をダウンロード（ClipPrint.zip）](https://github.com/Powerweb/ClipPrint/releases/latest/download/ClipPrint.zip)**　（[これまでのリリース](https://github.com/Powerweb/ClipPrint/releases)）
 
 zipを開いて `ClipPrint.app` を「アプリケーション」フォルダに入れ、起動してください。Developer ID で署名し、Appleの公証を受けています。
 
@@ -25,7 +25,7 @@ zipを開いて `ClipPrint.app` を「アプリケーション」フォルダに
 
 A menu bar app that puts whatever you print from an iPhone or iPad onto your Mac's clipboard. Your Mac shows up as an AirPrint printer; text, images and PDFs that arrive go to the clipboard.
 
-**[Download the latest version](https://github.com/Powerweb/ClipPrint/releases/latest)** — unzip, move `ClipPrint.app` to Applications and open it. Signed with Developer ID and notarized by Apple. Requires macOS 13 or later. Updates arrive automatically.
+**[Download the latest version](https://github.com/Powerweb/ClipPrint/releases/latest/download/ClipPrint.zip)** — unzip, move `ClipPrint.app` to Applications and open it. Signed with Developer ID and notarized by Apple. Requires macOS 13 or later. Updates arrive automatically.
 
 ---
 
